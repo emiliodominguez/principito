@@ -8,7 +8,7 @@ An unofficial homage to the book by Antoine de Saint-Exupéry. Narration is an o
 
 Deployed on Vercel with Web Analytics.
 
-Requires Node 26.12.1, pnpm 12.8.1, and for rebuilding assets, Blender 5.4 at `/Applications/Blender.app`.
+Requires Node 26.14.0, pnpm 12.8.1, and for rebuilding assets, Blender 5.4 at `/Applications/Blender.app`.
 
 ```sh
 pnpm install
